@@ -154,9 +154,9 @@ print("Otsu Threshold Value =", ret2)
 
 ## Developed By
 
-**Name: JINITH KUMAR V**
+**Name: SIVANTH T**
 
-**Register No: 212225040157** 
+**Register No: 212225240150** 
 
 ## Output
 
